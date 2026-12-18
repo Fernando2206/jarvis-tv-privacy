@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarvis TV: privacy policy / Política de privacidad</title>
+
+<style>
+:root { color-scheme: light dark; --bg:#fff; --fg:#1b1f24; --muted:#586069; --line:#d0d7de; --link:#0b5cad; --code:#f0f2f5; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14171c; --fg:#e6e9ee; --muted:#9aa4b2; --line:#2e353f; --link:#6cb2ff; --code:#222831; } }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width:42rem; margin:0 auto; padding:1rem 1rem 3rem; }
+nav { display:flex; gap:.5rem; margin:.5rem 0 1.5rem; }
+nav a { border:1px solid var(--line); border-radius:999px; padding:.4rem 1rem; color:var(--link); text-decoration:none; font-weight:600; }
+nav a:hover, nav a:focus { background:var(--code); }
+h1 { font-size:1.6rem; margin:1rem 0 .25rem; }
+h2 { font-size:1.3rem; margin:0 0 .5rem; }
+h3 { font-size:1.05rem; margin:1.6rem 0 .25rem; }
+p, ul { margin:.5rem 0; }
+li { margin:.25rem 0; }
+code { background:var(--code); padding:.05rem .3rem; border-radius:4px; font-size:.92em; overflow-wrap:anywhere; }
+.date { color:var(--muted); margin:0; }
+section { scroll-margin-top:1rem; }
+/* Language switch, no JavaScript: English is shown unless #es is the target. */
+#es { display:none; }
+#es:target { display:block; }
+#es:target ~ #en { display:none; }
+</style>
+</head>
+<body>
+<main>
+<h1>Jarvis TV</h1>
+<p class="date">Privacy policy / Política de privacidad · 2026-12-18</p>
+<nav aria-label="Language / Idioma">
+<a href="#en" hreflang="en" lang="en">English</a>
+<a href="#es" hreflang="es" lang="es">Español</a>
+</nav>
+<section id="es" lang="es">
+<h2>Política de privacidad</h2>
+<p><strong>Jarvis TV</strong> (paquete <code>com.jarvistv.jarvis_tv</code>) es un mando por voz para televisores LG con webOS. Esta página dice qué hace la app con tus datos. Última modificación: 2026-12-18.</p>
+<h3>1. Sin cuenta</h3>
+<p>La app no tiene registro ni inicio de sesión. El desarrollador no sabe quién eres.</p>
+<h3>2. Lo que se queda en tu teléfono</h3>
+<p>Esto se guarda solo en tu teléfono, en el almacenamiento privado de la app (<code>shared_preferences</code> de Android), y no se envía al desarrollador:</p>
+<ul>
+<li>tu nombre (si lo pones) y los ajustes (tema, vibración, velocidad de la voz, límite de volumen nocturno, horas de silencio, ratón aéreo, modo Simple, seguir escuchando, pausar en llamadas);</li>
+<li>los televisores que añadiste: nombre y dirección de red, la clave de emparejamiento que el televisor dio a la app y la dirección de hardware (MAC) del televisor para encenderlo;</li>
+<li>tu historial de lo que pediste (hasta 50 entradas) y cuántas veces usas cada comando;</li>
+<li>las rutinas que enseñaste a Jarvis, las rutinas programadas, los recordatorios, los atajos rápidos, los nombres de canales guardados, los vídeos guardados, los últimos enlaces de YouTube y las apps recientes reproducidos;</li>
+<li>el tiempo que cada app estuvo en primer plano en tu televisor mientras la app estaba abierta (30 días) y el volumen que fijaste por app.</li>
+</ul>
+<p>Desinstalar la app o borrar sus datos elimina todo esto. La app tiene opciones para borrar algunas de estas listas. "Copiar configuración" pone tu configuración (sin claves de emparejamiento) como texto en el portapapeles del teléfono; la app lee el portapapeles solo cuando tocas "Pegar del portapapeles". Android puede incluir los datos de una app en la copia de seguridad del teléfono en tu cuenta de Google si tienes esa copia activada; es un ajuste del teléfono, no algo que envíe la app.</p>
+<h3>3. Micrófono y reconocimiento de voz</h3>
+<p>La app pide el micrófono para oír tus comandos de voz. Usa el servicio de reconocimiento de voz de tu teléfono (en la mayoría de los Android, el de Google). La app no graba, guarda ni envía audio, y solo conserva el texto que devuelve el servicio (en tu historial). El servicio de reconocimiento del teléfono puede procesar tu audio por su cuenta, con sus propias condiciones; la app no lo controla. El micrófono se usa mientras la app está abierta y escuchando. La voz de síntesis del propio teléfono dice las respuestas.</p>
+<h3>4. Estado del teléfono (llamadas)</h3>
+<p>Solo si activas "Pausar en llamadas", la app pide el permiso de Android <code>READ_PHONE_STATE</code>. Se usa para una sola cosa: saber si el teléfono está en una llamada o no, para pausar el televisor. La app nunca lee números de teléfono, contactos ni el registro de llamadas. Si no lo activas, el permiso no se pide.</p>
+<h3>5. Conexión con tu televisor e internet</h3>
+<ul>
+<li><strong>Tu televisor:</strong> la app habla con tu televisor LG por tu red local (para encontrarlo, enviar comandos, leer su volumen, apps y canal, mostrar iconos, encenderlo con Wake-on-LAN y, para el ratón aéreo, leer el giroscopio del teléfono). Lo que dices o escribes como comando, recordatorio o mensaje se envía al televisor. El software del televisor sigue las políticas de LG, no esta. La conexión con el televisor va cifrada, pero la app acepta el certificado propio del televisor para la dirección que configuraste sin comprobarlo con una autoridad pública.</li>
+<li><strong>Vídeos:</strong> cuando dices "pon un vídeo de...", la app envía tus palabras de búsqueda desde tu teléfono a YouTube (<code>www.youtube.com</code>), como haría un navegador, junto con la dirección de internet de tu teléfono, y le dice al televisor qué vídeo abrir. A esa petición se aplica la política de YouTube.</li>
+<li><strong>Nada más:</strong> la app no tiene anuncios, ni analítica, ni seguimiento, ni identificador de publicidad.</li>
+</ul>
+<h3>6. Informe opcional de un comando no entendido</h3>
+<p>Está desactivado por defecto. Si activas "Ofrecer informar de comandos no entendidos" en la pestaña Control, Jarvis puede preguntar, tras una frase que no entendió, si quieres enviar un informe. No se envía nada hasta que tocas <strong>Enviar</strong> en una vista previa que muestra exactamente el texto. Si dices "no" o tocas "No enviar", no se envía nada. Qué se envía:</p>
+<ul>
+<li>la frase (puedes editarla; las direcciones de correo y las secuencias de 6 o más cifras se sustituyen por <code>[removed]</code>; máximo 300 caracteres);</li>
+<li>su idioma (<code>en</code> o <code>es</code>), la versión de la app, la respuesta (<code>did not understand</code>) y la hora;</li>
+<li>un identificador aleatorio de la instalación creado en tu teléfono (no es el identificador del dispositivo, ni el de publicidad, ni tu cuenta ni tu número).</li>
+</ul>
+<p>No se envía: audio, modelo ni dirección del televisor, nombres, rutinas, historial, contactos. Como máximo 10 informes al día. Los informes van a un proyecto de Firebase (Google Firebase, base de datos Firestore, con inicio de sesión anónimo) gestionado por el desarrollador; Firebase actúa como encargado que los almacena, y Google también ve la dirección de internet del teléfono en la conexión. El desarrollador lee los informes para mejorar el reconocimiento de comandos. Las frases pueden ser personales: lee la vista previa. En la misma tarjeta, <strong>Reiniciar identificador</strong> crea un id aleatorio nuevo, de modo que los informes posteriores no se vinculan a los anteriores.</p>
+<h3>7. Menores</h3>
+<p>La app es para público general y no está diseñada para niños. El desarrollador no recoge a sabiendas datos de menores.</p>
+<h3>8. Tus datos y cómo borrarlos</h3>
+<p>Todo lo de la sección 2 está en tu teléfono: bórralo desde la app, borrando los datos de la app o desinstalándola. Para informes ya enviados (sección 6), escribe a la dirección de contacto con la frase que enviaste y más o menos cuándo; el desarrollador la buscará y la borrará. Restablecer el id del informe no borra informes anteriores.</p>
+<h3>9. Contacto y cambios</h3>
+<p>Preguntas o peticiones de borrado: <code>fernandojosesalcedosolano@gmail.com</code>. Si esta política cambia, cambia la fecha de arriba.</p>
+</section>
+<section id="en" lang="en">
+<h2>Privacy policy</h2>
+<p><strong>Jarvis TV</strong> (package <code>com.jarvistv.jarvis_tv</code>) is a voice remote for LG webOS TVs. This page says what the app does with your data. Last change: 2026-12-18.</p>
+<h3>1. No account</h3>
+<p>The app has no sign-up and no login. The developer does not know who you are.</p>
+<h3>2. What stays on your phone</h3>
+<p>These are saved only on your phone, in the app's private storage (Android <code>shared_preferences</code>), and are not sent to the developer:</p>
+<ul>
+<li>your name (if you set one) and settings (theme, haptics, voice speed, night volume limit, quiet hours, air mouse, Simple mode, keep listening, pause on calls);</li>
+<li>the TVs you added: name and network address, the pairing key the TV gave to the app, and the TV's hardware (MAC) address used to switch it on;</li>
+<li>your history of what you asked (up to 50 entries) and how often you use each command;</li>
+<li>routines you taught Jarvis, scheduled routines, reminders, quick shortcuts, saved channel names, saved videos, the last YouTube links and recent apps played;</li>
+<li>the time each app was in the foreground on your TV while the app was open (kept 30 days) and the volume you set per app.</li>
+</ul>
+<p>Uninstalling the app or clearing its data deletes all of it. The app has options to erase some of these lists. "Copy setup" puts your setup (without pairing keys) on the phone's clipboard as text; the app reads the clipboard only when you tap "Paste from clipboard" (or the paste button of the video-link sheet). Android may include an app's data in the phone's own backup to your Google account if you have that backup turned on; that is a phone setting, not something the app sends.</p>
+<h3>3. Microphone and speech recognition</h3>
+<p>The app asks for the microphone to hear your voice commands. It uses the speech recognition service of your phone (on most Android phones, Google's). The app does not record, save or send audio, and it keeps only the text the service returns (in your history). The phone's recognition service may process your audio itself under its own terms; the app does not control that. The microphone is used while the app is open and listening. The phone's own text-to-speech voice speaks the answers.</p>
+<h3>4. Phone state (calls)</h3>
+<p>Only if you turn on "Pause on phone calls", the app asks for the Android permission <code>READ_PHONE_STATE</code>. It is used for one thing: to know whether the phone is in a call or not, so the TV can be paused. The app never reads phone numbers, contacts or the call log. If you do not turn it on, the permission is not requested.</p>
+<h3>5. Connection to your TV and the internet</h3>
+<ul>
+<li><strong>Your TV:</strong> the app talks to your LG TV over your local network (to find it, to send commands, to read its volume, apps and channel, to show icons, to switch it on with Wake-on-LAN, and for the air mouse, which reads the phone's gyroscope). What you say or type as a command, a reminder or a message is sent to the TV. The TV's own software then follows LG's policies, not this one. The TV connection is encrypted, but the app accepts the TV's own certificate for the address you set without verifying it against a public authority.</li>
+<li><strong>Videos:</strong> when you say "play a video about...", the app sends your search words from your phone to YouTube (<code>www.youtube.com</code>), the way a browser does, together with your phone's internet address, and tells the TV which video to open. YouTube's own policy applies to that request.</li>
+<li><strong>Nothing else:</strong> the app has no ads, no analytics, no tracking and no advertising id.</li>
+</ul>
+<h3>6. Optional report of an unknown command</h3>
+<p>This is off by default. If you turn on "Offer to report unknown commands" in the Control tab, Jarvis may ask, after a sentence it did not understand, whether you want to send a report. Nothing is sent until you tap <strong>Send</strong> on a preview that shows exactly the text. If you say "no" or tap "Do not send", nothing is sent. What is sent:</p>
+<ul>
+<li>the sentence (you can edit it; email addresses and number sequences of 6 or more digits are replaced by <code>[removed]</code>; at most 300 characters);</li>
+<li>its language (<code>en</code> or <code>es</code>), the app version, the answer (<code>did not understand</code>) and the time;</li>
+<li>a random install id made on your phone (it is not your device id, advertising id, account or phone number).</li>
+</ul>
+<p>Not sent: audio, TV model, TV address, names, routines, history, contacts. At most 10 reports a day. Reports go to a Firebase project (Google Firebase, Firestore database, with an anonymous sign-in) run by the developer; Firebase acts as a processor that stores them, and Google also sees the phone's internet address in the connection. The developer reads the reports to improve command recognition. Sentences can be personal: read the preview. In the same card, <strong>Reset report id</strong> makes a new random id, so later reports are not linked to the earlier ones.</p>
+<h3>7. Children</h3>
+<p>The app is for a general audience and is not designed for children. The developer does not knowingly collect data from children.</p>
+<h3>8. Your data and how to delete it</h3>
+<p>Everything in section 2 is on your phone: delete it from the app or by clearing the app's data or uninstalling. For reports already sent (section 6), write to the contact address below with the sentence you sent and about when; the developer will look for it and delete it. Resetting the report id does not delete earlier reports.</p>
+<h3>9. Contact and changes</h3>
+<p>Questions or deletion requests: <code>fernandojosesalcedosolano@gmail.com</code>. If this policy changes, the date at the top changes.</p>
+</section>
+</main>
+</body>
+</html>
